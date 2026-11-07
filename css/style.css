@@ -163,3 +163,24 @@ body {
 .card-kenya {
     background-image: url('../img/Kenyan-coffee9.jpg');
 }
+
+/* Source code link — a quiet footer in the page's serif type and crema colour */
+.site-footer {
+    padding: 2rem 1rem 2.5rem;
+    text-align: center;
+}
+
+.repo-link {
+    color: #d4a373;
+    font: italic 1.05rem/1.4 'Playfair Display', serif;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(212, 163, 115, 0.45);
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.repo-link:hover,
+.repo-link:focus-visible {
+    color: #f0c99a;
+    border-color: #f0c99a;
+    outline: none;
+}
