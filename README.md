@@ -1,6 +1,8 @@
+<!--suppress MarkdownUnresolvedFileReference -->
+
 # The Best Coffee Regions
 
-[English](#english) · [Русский](#russian) · [עברית](#hebrew)
+[English](#english) · [Русский](#russian) · [עברית](#hebrew) · [Español](#spanish) · [Français](#french)
 
 <a name="english"></a>
 
@@ -146,3 +148,103 @@ HTML5 · CSS3 · JavaScript · GitHub Pages
 - יכולות: סינון לפי טעם ומפה אופציונלית, תוך שמירת הגישה הפשוטה לששת האזורים.
 
 </div>
+
+---
+
+<a name="spanish"></a>
+
+## Español
+
+**Las mejores regiones cafeteras**
+
+Una página sobre seis famosas regiones cafeteras: Brasil, Colombia, India, Etiopía, Costa Rica y Kenia. Las tarjetas se generan a partir de un archivo de datos y cada región tiene su propia música.
+
+**Demo:** https://dubnovalexey.github.io/Best-Coffee-Regions_05L/
+
+### Recorrido rápido
+
+Elija una región, ponga la música y pase a otra tarjeta: compare el contenido y el cambio de pista. El enlace «Learn more» abre material de referencia externo.
+
+Para leer el código, siga `js/data.js` → `js/render.js` → `js/audio-player.js`; `js/main.js` primero construye las tarjetas y luego conecta el reproductor. No hace falta compilar ni tener cuenta.
+
+Los enlaces de idioma de arriba cambian la documentación; no traducen la interfaz de la demo.
+
+### Cómo está hecho
+
+- `js/data.js` — las regiones: nombre, descripción, pista y enlace «más información».
+- `js/render.js` construye las tarjetas a partir de los datos; `js/audio-player.js` — la música; `js/main.js` lo une todo.
+
+### Música
+
+Cada región tiene su pista.
+
+- India — Carbon Based Lifeforms, «Photosynthesis»
+- Kenia — Kazdoura, «Khayal»
+
+La música pertenece a sus autores y solo se usa en este proyecto educativo sin fines comerciales. Si usted es titular de los derechos y quiere que se retire una pista, abra un issue y la quitaré.
+
+### Tecnologías
+
+HTML5 · CSS3 · JavaScript (DOM, salida desde datos) · `<audio>` · GitHub Pages
+
+### Cómo ejecutarlo
+
+Abra `index.html` en el navegador.
+
+### Plan de desarrollo
+
+Son propuestas, no funciones ya implementadas.
+
+- Visual: añadir un perfil de sabor compacto y un favicon de grano de café legible en tamaño pequeño.
+- Ingeniería: un botón Play/Pause accesible con el teclado y una prueba de regresión permanente para los cambios rápidos de pista.
+- Funciones: añadir un filtro de sabor y un mapa opcional, manteniendo la vista sencilla de las seis regiones.
+
+---
+
+<a name="french"></a>
+
+## Français
+
+**Les meilleures régions du café**
+
+Une page sur six célèbres régions caféières : le Brésil, la Colombie, l'Inde, l'Éthiopie, le Costa Rica et le Kenya. Les cartes sont construites à partir d'un fichier de données, et chaque région a sa propre musique.
+
+**Démo :** https://dubnovalexey.github.io/Best-Coffee-Regions_05L/
+
+### Visite rapide
+
+Choisissez une région, lancez la musique et passez à une autre carte : comparez le contenu et le changement de piste. Le lien « Learn more » ouvre une source externe.
+
+Pour lire le code, suivez `js/data.js` → `js/render.js` → `js/audio-player.js` ; `js/main.js` construit d'abord les cartes, puis branche le lecteur. Ni compilation ni compte ne sont nécessaires.
+
+Les liens de langue ci-dessus changent la documentation ; ils ne traduisent pas l'interface de la démo.
+
+### Comment c'est fait
+
+- `js/data.js` — les régions : nom, description, piste et lien « en savoir plus ».
+- `js/render.js` construit les cartes à partir des données ; `js/audio-player.js` — la musique ; `js/main.js` relie le tout.
+
+### Musique
+
+Chaque région a sa piste.
+
+- Inde — Carbon Based Lifeforms, « Photosynthesis »
+- Kenya — Kazdoura, « Khayal »
+
+La musique appartient à ses auteurs et n'est utilisée que dans ce projet d'étude non commercial. Si vous êtes titulaire des droits et souhaitez qu'une piste soit retirée, ouvrez une issue : je la retirerai.
+
+### Technologies
+
+HTML5 · CSS3 · JavaScript (DOM, rendu à partir des données) · `<audio>` · GitHub Pages
+
+### Lancer le projet
+
+Ouvrez `index.html` dans le navigateur.
+
+### Pistes d'évolution
+
+Ce sont des propositions, pas des fonctions déjà réalisées.
+
+- Visuel : ajouter un profil aromatique compact et un favicon en grain de café lisible en petit format.
+- Ingénierie : un bouton Play/Pause accessible au clavier et un test de non-régression permanent pour les changements rapides de piste.
+- Fonctions : ajouter un filtre par goût et une carte facultative, en gardant la vue simple des six régions.
