@@ -1,3 +1,51 @@
+/* Что делает: оформление страницы — шрифты, шапка, сетка карточек, фото регионов, подвал. */
+
+/* Шрифты лежат в папке fonts/ (лицензия — fonts/OFL.txt): страница не ждёт чужой сервер, и заголовок не прыгает */
+@font-face {
+    font-family: 'Playfair Display';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url('../fonts/playfair-display-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/playfair-display-400-italic.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url('../fonts/poppins-300.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../fonts/poppins-400.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url('../fonts/poppins-600.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 body {
     background-image: linear-gradient(rgba(26, 14, 9, 0.45),
     rgba(26, 14, 9, 0.45)),
@@ -59,6 +107,11 @@ body {
     /* min(350px, 100%): на узком телефоне карточка не шире экрана (раньше страница прокручивалась вбок) */
     grid-template-columns: repeat(auto-fit, minmax(min(350px, 100%), 1fr));
     gap: 30px;
+}
+
+/* Пока скрипт не нарисовал карточки, держим под них место: подвал не прыгает */
+.country-grid:empty {
+    min-height: 100vh;
 }
 
 /* Базовое состояние карточки */
@@ -175,6 +228,44 @@ body {
 
 .card-kenya {
     background-image: url('../img/Kenyan-coffee9.jpg');
+}
+
+/* Лёгкие копии тех же фото (AVIF, папка img/light/). Браузер, который их не знает, покажет прежние файлы.
+   Меняете фото — замените и его лёгкую копию */
+@supports (background-image: image-set(url('../img/light/header.avif') type('image/avif'))) {
+    body {
+        background-image: linear-gradient(rgba(26, 14, 9, 0.45), rgba(26, 14, 9, 0.45)),
+        image-set(url('../img/light/bg-beans.avif') type('image/avif'), url('../img/bg-beans.webp') type('image/webp'));
+    }
+
+    .header {
+        background-image: linear-gradient(
+                to bottom,
+                rgba(43, 24, 16, 0.3) 0%,
+                rgba(43, 24, 16, 0.45) 70%,
+                rgba(43, 24, 16, 0.75) 100%
+        ), image-set(url('../img/light/header.avif') type('image/avif'), url('../img/Image20260629205240.jpg') type('image/jpeg'));
+    }
+
+    .card-brazil {
+        background-image: image-set(url('../img/light/brazil.avif') type('image/avif'), url('../img/brazil.webp') type('image/webp'));
+    }
+
+    .card-india {
+        background-image: image-set(url('../img/light/indian_farmers.avif') type('image/avif'), url('../img/indian_farmers.webp') type('image/webp'));
+    }
+
+    .card-ethiopia {
+        background-image: image-set(url('../img/light/efiopoia11.avif') type('image/avif'), url('../img/efiopoia11.jpg') type('image/jpeg'));
+    }
+
+    .card-costa-rica {
+        background-image: image-set(url('../img/light/costa-rica.avif') type('image/avif'), url('../img/costa-rica.webp') type('image/webp'));
+    }
+
+    .card-kenya {
+        background-image: image-set(url('../img/light/Kenyan-coffee9.avif') type('image/avif'), url('../img/Kenyan-coffee9.jpg') type('image/jpeg'));
+    }
 }
 
 /* Source code link — a quiet footer in the page's serif type and crema colour */

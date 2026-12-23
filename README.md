@@ -24,6 +24,8 @@ The language links above switch the documentation; they do not translate the exi
 
 - `js/data.js` — the regions: name, description, track and a link to read more.
 - `js/render.js` — builds the cards from the data; `js/audio-player.js` — the music; `js/main.js` connects everything.
+- `fonts/` — the page's own copies of Playfair Display and Poppins (SIL Open Font License, `fonts/OFL.txt`); nothing is requested from Google Fonts.
+- `img/light/` — light AVIF copies of the photos; the original files stay as a fallback. Replacing a photo? Replace its light copy too.
 
 ### Music
 
@@ -74,6 +76,8 @@ These are proposals, not currently implemented features.
 
 - `js/data.js` — регионы: название, описание, трек и ссылка «подробнее».
 - `js/render.js` строит карточки из данных; `js/audio-player.js` — музыка; `js/main.js` соединяет всё вместе.
+- `fonts/` — свои копии шрифтов Playfair Display и Poppins (лицензия SIL Open Font License, `fonts/OFL.txt`); к Google Fonts страница не обращается.
+- `img/light/` — лёгкие копии фото в AVIF; прежние файлы остались запасными. Меняете фото — замените и его лёгкую копию.
 
 ### Музыка
 
@@ -121,6 +125,11 @@ HTML5 · CSS3 · JavaScript (DOM, вывод из данных) · `<audio>` · 
 לעיון בקוד: `js/data.js` → `js/render.js` → `js/audio-player.js`. הקובץ `js/main.js` בונה את הכרטיסים לפני חיבור הנגן. אין צורך בבנייה או בחשבון.
 
 קישורי השפה למעלה מחליפים את התיעוד, ולא מתרגמים את ממשק ההדגמה הקיים.
+
+### גופנים ותמונות
+
+- `fonts/` — עותקים מקומיים של הגופנים Playfair Display ו‑Poppins (רישיון SIL Open Font License, `fonts/OFL.txt`); הדף אינו פונה אל Google Fonts.
+- `img/light/` — עותקי AVIF קלים של התמונות; הקבצים המקוריים נשארו כגיבוי. מחליפים תמונה? החליפו גם את העותק הקל שלה.
 
 ### מוזיקה
 
@@ -173,6 +182,8 @@ Los enlaces de idioma de arriba cambian la documentación; no traducen la interf
 
 - `js/data.js` — las regiones: nombre, descripción, pista y enlace «más información».
 - `js/render.js` construye las tarjetas a partir de los datos; `js/audio-player.js` — la música; `js/main.js` lo une todo.
+- `fonts/` — copias propias de Playfair Display y Poppins (licencia SIL Open Font License, `fonts/OFL.txt`); la página no se conecta a Google Fonts.
+- `img/light/` — copias ligeras de las fotos en AVIF; los archivos originales quedan como respaldo. Si cambia una foto, cambie también su copia ligera.
 
 ### Música
 
@@ -223,6 +234,8 @@ Les liens de langue ci-dessus changent la documentation ; ils ne traduisent pas
 
 - `js/data.js` — les régions : nom, description, piste et lien « en savoir plus ».
 - `js/render.js` construit les cartes à partir des données ; `js/audio-player.js` — la musique ; `js/main.js` relie le tout.
+- `fonts/` — copies locales de Playfair Display et Poppins (licence SIL Open Font License, `fonts/OFL.txt`) ; la page ne contacte pas Google Fonts.
+- `img/light/` — copies légères des photos en AVIF ; les fichiers d'origine restent en secours. Si vous remplacez une photo, remplacez aussi sa copie légère.
 
 ### Musique
 
